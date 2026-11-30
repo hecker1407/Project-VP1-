@@ -1,0 +1,9 @@
+streamlit
+scikit-learn==1.6.1
+pandas
+numpy
+matplotlib
+seaborn
+joblib
+shap
+openpyxl
